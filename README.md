@@ -35,3 +35,11 @@ I specialize in building responsive, type-safe web applications with **React**, 
 - **Mobile & Cross-Platform:** React Native, Flutter, Android & iOS
 - **Data & Cloud Infrastructure:** Databases, SQL/NoSQL, Docker, CI/CD & Cloud Deployment
 - **AI, Security & Systems:** Machine Learning, LLM integration, Application Security & Operating Systems
+
+
+### 📫 Contact & Collaboration
+
+- **Email:** salmanmukhtar00@gmail.com
+- **GitHub:** `@salmanmukhtar1`
+
+---
