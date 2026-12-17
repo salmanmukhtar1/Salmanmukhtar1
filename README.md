@@ -1,6 +1,6 @@
 # Hi, I'm Salman Mukhtar 👋
 
-### Frontend Developer | Exploring All Fields of Software Engineering
+### Frontend Developer | Exploring All Fields of Software
 
 I am a **Frontend Developer** actively expanding across the broader world of **Software Engineering**. My goal is to understand how software is designed, built, secured, and scaled across web, mobile, cloud, data, AI, and systems engineering.
 
