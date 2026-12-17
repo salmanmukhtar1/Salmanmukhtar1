@@ -1,41 +1,37 @@
 # Hi, I'm Salman Mukhtar 👋
 
-### Frontend Developer | Exploring All Fields of Software
+### Frontend Developer | Building Modern Web Applications
 
-I am a **Frontend Developer** actively expanding across the broader world of **Software Engineering**. My goal is to understand how software is designed, built, secured, and scaled across web, mobile, cloud, data, AI, and systems engineering.
-
----
-
-### 🛠️ Current Tech Stack & Tools
-
-**Frontend & Web Development**
-- **Languages:** HTML5, CSS3, JavaScript (ES6+), TypeScript
-- **Frameworks & Styling:** React, Redux, Tailwind CSS
-- **Development Environment:** Linux (Ubuntu), VS Code, Git, GitHub, Node.js
+I specialize in building responsive, type-safe web applications with **React**, **Redux**, **TypeScript**, and **Tailwind CSS**. While my current focus is mastering **Frontend & Full-Stack Web Development**, I am systematically expanding my skills across the broader landscape of software engineering.
 
 ---
 
-### 🧭 Software Engineering Roadmap & Areas of Focus
+### 🛠️ Core Tech Stack (Active)
 
-Rather than limiting myself to one niche, I am systematically studying and building across all major disciplines of software:
-
-| Domain | Focus Areas | Status |
-| :--- | :--- | :--- |
-| **Web & Application Development** | Frontend, Backend, Full-Stack, APIs, PWAs, SaaS, Web Performance & Security | 🟢 **Active** |
-| **Software Engineering & QA** | Software Architecture, Design Patterns, Testing, QA, System Integration | 🟡 **In Progress** |
-| **Mobile Development** | Cross-Platform & Native Apps (React Native, Flutter, Android, iOS) | 🔵 **Planned** |
-| **Data & Database Engineering** | Databases, Data Pipelines, Analytics, Big Data & Warehousing | 🔵 **Planned** |
-| **Cloud, DevOps & Networking** | Cloud Architecture, Containers, Kubernetes, CI/CD, Linux & Networking | 🔵 **Planned** |
-| **AI & Machine Learning** | Machine Learning, Deep Learning, LLMs, NLP, Computer Vision & AI Agents | 🔵 **Planned** |
-| **Cybersecurity & Systems** | Application Security, IAM, Cryptography, Operating Systems & Embedded | 🔵 **Planned** |
+- **Languages:** TypeScript, JavaScript (ES6+), HTML5, CSS3
+- **Frontend & State:** React, Redux, React Router, Tailwind CSS
+- **Workflow & Tools:** Git, GitHub, Linux (Ubuntu), VS Code, Vite, Node.js
 
 ---
 
-### 📂 Featured Repositories
+### 🚀 Featured Applications & Repositories
 
-- **`React`** — Interactive React applications including state management with Redux (`visa-app-redux`, `visa-app`, `Salman-react-app`)
-- **`Typescript`** — Strongly-typed TypeScript fundamentals covering OOP, generics, utility types, enums, and modules
-- **`JavaScript`** — 19 structured modules covering DOM manipulation, async/await, promises, ES6+, and a Student Registration Form app
-- **`Tailwindcss`** — Utility-first responsive UI styling
-- **`CSS`** — Core styling, layouts, typography, and box-model fundamentals
+- **`React`** — Multi-page React & TypeScript applications featuring centralized state management with Redux (`visa-app-redux`, `visa-app`, `Salman-react-app`)
+- **`Typescript`** — Strongly-typed TypeScript architecture covering interfaces, OOP, generics, utility types, enums, and modules
+- **`JavaScript`** — 19 structured ES6+ modules covering DOM manipulation, async/await, promises, and an interactive `student_reg_form` app
+- **`Tailwindcss`** — Responsive UI components and layouts built with utility-first Tailwind CSS
+- **`CSS`** — Core CSS3 styling, Flexbox, CSS Grid, and responsive design fundamentals
 - **`HTML`** — Semantic HTML5 structure, forms, tables, and multimedia
+
+---
+
+### 🧭 Learning Roadmap
+
+#### 🟢 Current Focus (Active & In Progress)
+- **Web & Full-Stack Development:** Frontend architecture, REST APIs, Backend fundamentals, Performance & Web Security
+- **Software Engineering Practices:** Clean code, modular design, testing, and version control workflows
+
+#### 🔵 Long-Term Software Exploration (Planned)
+- **Mobile & Cross-Platform:** React Native, Flutter, Android & iOS
+- **Data & Cloud Infrastructure:** Databases, SQL/NoSQL, Docker, CI/CD & Cloud Deployment
+- **AI, Security & Systems:** Machine Learning, LLM integration, Application Security & Operating Systems
