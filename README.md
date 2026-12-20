@@ -1,45 +1,53 @@
-# Hi, I'm Salman Mukhtar 👋
+# Salman Mukhtar
 
-### Frontend Developer | Building Modern Web Applications
+### Computer Scientist · Software Development & Engineering
 
-I specialize in building responsive, type-safe web applications with **React**, **Redux**, **TypeScript**, and **Tailwind CSS**. While my current focus is mastering **Frontend & Full-Stack Web Development**, I am systematically expanding my skills across the broader landscape of software engineering.
+I build software projects and continuously develop my foundations across programming, web technologies, and software engineering. This GitHub profile brings together practical applications, focused technology repositories, and my ongoing learning work.
 
----
-
-### 🛠️ Core Tech Stack (Active)
-
-- **Languages:** TypeScript, JavaScript (ES6+), HTML5, CSS3
-- **Frontend & State:** React, Redux, React Router, Tailwind CSS
-- **Workflow & Tools:** Git, GitHub, Linux (Ubuntu), VS Code, Vite, Node.js
+**Portfolio:** [SALMAN.OS](https://salman-os-one.vercel.app/) · **GitHub:** [@salmanmukhtar1](https://github.com/salmanmukhtar1)
 
 ---
 
-### 🚀 Featured Applications & Repositories
+## Featured Project
 
-- **`React`** — Multi-page React & TypeScript applications featuring centralized state management with Redux (`visa-app-redux`, `visa-app`, `Salman-react-app`)
-- **`Typescript`** — Strongly-typed TypeScript architecture covering interfaces, OOP, generics, utility types, enums, and modules
-- **`JavaScript`** — 19 structured ES6+ modules covering DOM manipulation, async/await, promises, and an interactive `student_reg_form` app
-- **`Tailwindcss`** — Responsive UI components and layouts built with utility-first Tailwind CSS
-- **`CSS`** — Core CSS3 styling, Flexbox, CSS Grid, and responsive design fundamentals
-- **`HTML`** — Semantic HTML5 structure, forms, tables, and multimedia
+### [SALMAN.OS — Interactive Portfolio](https://github.com/salmanmukhtar1/Salman-os)
+
+An interactive portfolio presented as a software operating environment, built with React, TypeScript, Vite, Redux Toolkit, and React Router.
+
+[Explore the live experience →](https://salman-os-one.vercel.app/)
 
 ---
 
-### 🧭 Learning Roadmap
+## Development Repositories
 
-#### 🟢 Current Focus (Active & In Progress)
-- **Web & Full-Stack Development:** Frontend architecture, REST APIs, Backend fundamentals, Performance & Web Security
-- **Software Engineering Practices:** Clean code, modular design, testing, and version control workflows
+| Repository | Focus |
+|---|---|
+| [React](https://github.com/salmanmukhtar1/React) | React applications, component architecture, routing, and state management |
+| [JavaScript](https://github.com/salmanmukhtar1/JavaScript) | Structured JavaScript learning modules, language fundamentals, DOM work, and asynchronous programming |
+| [Typescript](https://github.com/salmanmukhtar1/Typescript) | TypeScript fundamentals, type systems, object-oriented programming, generics, and utility types |
+| [HTML](https://github.com/salmanmukhtar1/HTML) | Semantic HTML, page structure, forms, tables, and multimedia |
+| [CSS](https://github.com/salmanmukhtar1/CSS) | CSS fundamentals, selectors, the box model, Flexbox, and layouts |
+| [Tailwindcss](https://github.com/salmanmukhtar1/Tailwindcss) | Utility-first styling and practical interface exercises |
 
-#### 🔵 Long-Term Software Exploration (Planned)
-- **Mobile & Cross-Platform:** React Native, Flutter, Android & iOS
-- **Data & Cloud Infrastructure:** Databases, SQL/NoSQL, Docker, CI/CD & Cloud Deployment
-- **AI, Security & Systems:** Machine Learning, LLM integration, Application Security & Operating Systems
+---
 
+## Current Technology Focus
 
-### 📫 Contact & Collaboration
+- **Languages:** JavaScript, TypeScript, HTML, CSS
+- **Frontend:** React, Redux Toolkit, React Router, Tailwind CSS
+- **Development tools:** Git, GitHub, Vite, Node.js, VS Code
+
+## Exploring Next
+
+Backend development, APIs, databases, software testing, application security, cloud deployment, and broader software engineering concepts.
+
+---
+
+## Contact
 
 - **Email:** salmanmukhtar00@gmail.com
-- **GitHub:** `@salmanmukhtar1`
+- **Portfolio:** [salman-os-one.vercel.app](https://salman-os-one.vercel.app/)
 
 ---
+
+*Building, learning, and improving through practical work.*
