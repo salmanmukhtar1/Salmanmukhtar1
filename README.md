@@ -1,53 +1,28 @@
 # Salman Mukhtar
 
-### Computer Scientist · Software Development & Engineering
+### Computer Scientist
 
-I build software projects and continuously develop my foundations across programming, web technologies, and software engineering. This GitHub profile brings together practical applications, focused technology repositories, and my ongoing learning work.
+Welcome to my GitHub. This is where I keep the projects I'm building and the things I'm learning along the way. Most of my work here is around web development, but I'm interested in software engineering more broadly too.
 
-**Portfolio:** [SALMAN.OS](https://salman-os-one.vercel.app/) · **GitHub:** [@salmanmukhtar1](https://github.com/salmanmukhtar1)
+My main project is **[SALMAN.OS](https://salman-os-one.vercel.app/)** — a portfolio I built to feel more like exploring a small desktop environment than scrolling through a standard portfolio page.
 
----
+## A few places to start
 
-## Featured Project
+- **[SALMAN.OS](https://github.com/salmanmukhtar1/Salman-os)** — my interactive portfolio, built with React and TypeScript. [Open the live site](https://salman-os-one.vercel.app/).
+- **[React](https://github.com/salmanmukhtar1/React)** — applications and practice with components, routing, and state.
+- **[JavaScript](https://github.com/salmanmukhtar1/JavaScript)** — exercises across the language, including DOM work and asynchronous JavaScript.
+- **[TypeScript](https://github.com/salmanmukhtar1/Typescript)** — examples covering types, interfaces, classes, generics, and modules.
+- **[HTML](https://github.com/salmanmukhtar1/HTML)** and **[CSS](https://github.com/salmanmukhtar1/CSS)** — the foundations behind the pages and layouts.
+- **[Tailwind CSS](https://github.com/salmanmukhtar1/Tailwindcss)** — small projects and experiments with utility classes.
 
-### [SALMAN.OS — Interactive Portfolio](https://github.com/salmanmukhtar1/Salman-os)
+## Tools I work with
 
-An interactive portfolio presented as a software operating environment, built with React, TypeScript, Vite, Redux Toolkit, and React Router.
+JavaScript · TypeScript · React · Redux Toolkit · React Router · HTML · CSS · Tailwind CSS · Vite · Node.js · Git
 
-[Explore the live experience →](https://salman-os-one.vercel.app/)
+I'm continuing to build, test ideas, and get better by making things. There's more to come.
 
----
+## Find me
 
-## Development Repositories
-
-| Repository | Focus |
-|---|---|
-| [React](https://github.com/salmanmukhtar1/React) | React applications, component architecture, routing, and state management |
-| [JavaScript](https://github.com/salmanmukhtar1/JavaScript) | Structured JavaScript learning modules, language fundamentals, DOM work, and asynchronous programming |
-| [Typescript](https://github.com/salmanmukhtar1/Typescript) | TypeScript fundamentals, type systems, object-oriented programming, generics, and utility types |
-| [HTML](https://github.com/salmanmukhtar1/HTML) | Semantic HTML, page structure, forms, tables, and multimedia |
-| [CSS](https://github.com/salmanmukhtar1/CSS) | CSS fundamentals, selectors, the box model, Flexbox, and layouts |
-| [Tailwindcss](https://github.com/salmanmukhtar1/Tailwindcss) | Utility-first styling and practical interface exercises |
-
----
-
-## Current Technology Focus
-
-- **Languages:** JavaScript, TypeScript, HTML, CSS
-- **Frontend:** React, Redux Toolkit, React Router, Tailwind CSS
-- **Development tools:** Git, GitHub, Vite, Node.js, VS Code
-
-## Exploring Next
-
-Backend development, APIs, databases, software testing, application security, cloud deployment, and broader software engineering concepts.
-
----
-
-## Contact
-
-- **Email:** salmanmukhtar00@gmail.com
-- **Portfolio:** [salman-os-one.vercel.app](https://salman-os-one.vercel.app/)
-
----
-
-*Building, learning, and improving through practical work.*
+- [Portfolio — SALMAN.OS](https://salman-os-one.vercel.app/)
+- [GitHub — @salmanmukhtar1](https://github.com/salmanmukhtar1)
+- Email: salmanmukhtar00@gmail.com
